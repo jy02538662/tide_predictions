@@ -3,6 +3,8 @@
 > **Position**: the unified experiment project for the Quantum Tide Theory's **distinctive predictions**. Each "Gate" is a sub-direction, derived independently and closed independently. This is not a project for one single prediction.
 > **Nature**: symbolic (sympy) + numerical (numpy/scipy) double verification; every step is traceable ("source" = an existing result in an upstream preprint, "new derivation" = derived in this project).
 > **Upstream anchors**: preprints 1.0–1.11 (see each Gate directory).
+>
+> **Entry point**: the full map of the theory — all 93 Zenodo records and the six code repositories — is the [Quantum Tide Theory 3.0 Preprint Navigation Guide](https://doi.org/10.5281/zenodo.25871357) (DOI 10.5281/zenodo.25871357).
 
 ## Gate list
 

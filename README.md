@@ -1,58 +1,58 @@
-# Tide Predictions — 量子潮水理论 · 独有预言（统一项目）
+# Tide Predictions — Quantum Tide Theory · Distinctive Predictions (unified project)
 
-> **定位**：量子潮水理论**「独有预言」的统一实验项目**。每个「门」是一个子方向，独立推导、独立收口。不是某个单一预言的项目。
-> **性质**：符号（sympy）+ 数值（numpy/scipy）双验，每一步有据可依（「据」= 上游预印本已有结果，「新推导」= 本项目新推）。
-> **上游锚点**：预印本 1.0–1.11 各锚点（见各门目录）。
+> **Position**: the unified experiment project for the Quantum Tide Theory's **distinctive predictions**. Each "Gate" is a sub-direction, derived independently and closed independently. This is not a project for one single prediction.
+> **Nature**: symbolic (sympy) + numerical (numpy/scipy) double verification; every step is traceable ("source" = an existing result in an upstream preprint, "new derivation" = derived in this project).
+> **Upstream anchors**: preprints 1.0–1.11 (see each Gate directory).
 
-## 门列表
+## Gate list
 
-| 门 | 独有预言 | 状态 |
+| Gate | Distinctive prediction | Status |
 | --- | --- | --- |
-| 门 1 | 观察者依赖引力修正（观察者内化 ⟹ 不同 λ_c 看到不同长程/截断） | ✅ **已收口 = 负结果**（2026-09-25） |
-| 门 2 | 内禀 Kramers 材料对称性预言（π 磁通 T²=−1 ⟹ T 破缺仍 Kramers 简并） | ✅ **已收口 = 正结果，独有预言成立**（2026-09-25） |
-| C1 | 纯 1/t（无对数周期振荡） | ✅ **已收口 = 恒等式，降级为判据**（2026-09-25） |
-| 门 3 | 颜色 ⟹ 手征（颜色三重态必伴随手征结构） | ✅ **已收口 = 结构约束方向**（2026-09-25） |
-| 门 4 | 量子时钟修正（时间分辨率依赖模流谱） | ✅ **已收口 = 负结果**（混淆谱隙谱宽，2026-09-25） |
-| 门 5 | 量子化截断印记（量子噪声谱离散非均匀） | ✅ **已收口 = 诠释，非预言**（2026-09-25） |
-| Born | Born 偏离判据（偏离 \|ψ\|² ⟺ 外部观察者） | ✅ **已精确化（2026-09-25）**：球谐展开定量化偏离度 D |
-| 门 2 扩展 | 内禀 Kramers 对破 T 扰动的鲁棒性（Haldane 扫到 t₂=5.0） | ✅ **已推完（2026-09-25）**：破 T 强鲁棒坐实 |
-| C₂(z) 材料对应 | 偶 m 禁戒的可观测签名（旋量 BEC/磁 Hopfion） | ✅ **已推完（2026-09-25）**：定理完整链（球谐选择规则）+ 偶 m 功率差 4 量级 |
-| 门 3 精确化 | 颜色⟹手征 逻辑链验证 | ✅ **已推完（2026-09-25）**：正向链验证，逆命题依赖唯一性 |
-| 自指→量子信息 | 谱投影 PVM = 稳定子码构件 | ✅ **已推完（2026-09-25）**：厄米 D ⟹ 谱投影 ⟹ PVM ⟹ 稳定子码构件 |
-| 模流量子计量 | 换角度（谱离散性） | ❌ **已推完（2026-09-25）**：仍标准结果，无独有预言 |
-| 标准预言（引力侧） | 黑洞阴影 / 引力波色散 / 伽马暴延迟 / 维度流（**标准，非独有**） | ✅ **已推完（2026-09-25）**：量级坐实，均测不出 / 框架无来源 |
+| Gate 1 | Observer-dependent gravity corrections (observer internalization ⟹ different λ_c sees different long-range/cutoff) | ✅ closed = **negative result** (2026-09-25) |
+| Gate 2 | Intrinsic Kramers material-symmetry prediction (π-flux T²=−1 ⟹ Kramers degeneracy survives T-breaking) | ✅ closed = **positive result, the distinctive prediction holds** (2026-09-25) |
+| C1 | Pure 1/t (no logarithmic-periodic oscillation) | ✅ closed = an identity, downgraded to a criterion (2026-09-25) |
+| Gate 3 | Color ⟹ chirality (a color triplet necessarily comes with chiral structure) | ✅ closed = structural-constraint direction (2026-09-25) |
+| Gate 4 | Quantum-clock corrections (time resolution depends on the modular-flow spectrum) | ✅ closed = negative result (confuses spectral gap with spectral width, 2026-09-25) |
+| Gate 5 | Quantization-truncation imprint (quantum noise spectrum discrete and non-uniform) | ✅ closed = interpretation, not a prediction (2026-09-25) |
+| Born | Born deviation criterion (deviation from \|ψ\|² ⟺ an external observer) | ✅ refined (2026-09-25): spherical-harmonic expansion gives the quantitative deviation D |
+| Gate 2 extension | Robustness of intrinsic Kramers against T-breaking (Haldane scan up to t₂=5.0) | ✅ derived (2026-09-25): strong T-breaking robustness established |
+| C₂(z) material correspondence | The observable signature of the even-m selection rule (spinor BEC / magnetic Hopfions) | ✅ derived (2026-09-25): the full theorem chain (spherical-harmonic selection rule) + even-m power gap of 4 orders |
+| Gate 3 refinement | Verification of the color⟹chirality logic chain | ✅ derived (2026-09-25): forward chain verified; the converse depends on uniqueness |
+| Self-reference → quantum information | Spectral projections PVM = stabilizer-code building blocks | ✅ derived (2026-09-25): Hermitian D ⟹ spectral projections ⟹ PVM ⟹ stabilizer-code building blocks |
+| Modular-flow quantum metrology | A different angle (spectral discreteness) | ❌ derived (2026-09-25): still a standard result, no distinctive prediction |
+| Standard predictions (gravity side) | Black-hole shadow / GW dispersion / GRB delay / dimensional flow (**standard, not distinctive**) | ✅ derived (2026-09-25): orders of magnitude established; all unmeasurable / no framework origin |
 
-> 门的定位见 vault [[应用版图与待分析清单（观察者引力修正+内禀Kramers）]]；执行顺序见 [[量子潮水理论行动指南 v9（A和B完成·超导收口·独有预言两门）]] 第 1 步。**6 个门 + C1 + 优先挖 5 方向全部收口/推完，唯一正结果 = 门 2（内禀 Kramers）。**
+> **One line**: all 6 Gates + C1 + 5 priority directions are closed/derived; the **only positive result = Gate 2 (intrinsic Kramers)**.
 
 ---
 
-## 门 1：观察者依赖引力修正（已收口 = 负结果）
+## Gate 1: Observer-dependent gravity corrections (closed = negative result)
 
-### 推导链（每步标注「据」或「新推导」）
+### Derivation chain (each step labeled "source" or "new derivation")
 
-| 步 | 内容 | 性质 |
+| Step | Content | Nature |
 | --- | --- | --- |
-| 1 | 无外部观察者 ⟹ 尺度不变 ⟹ 观察者态 ρ=C/λ（对数均匀谱，无特征尺度） | 据（预印本 1.3 §3，唯一性定理） |
-| 2 | 真实观察者谱**有限支撑** λ∈[λ_min, λ_c]（观察者有分辨率上限） | 新假设 |
-| 3 | 截断引入特征尺度 Δ=ln(λ_c/λ_min)，破坏尺度不变 | 新推导 |
-| 4 | h(ω)~log\|ω\| 的支撑被截到 \|ω\|≤Δ ⟹ G(t) 的 1/t 尾巴被修正 | 新推导 |
-| 5 | 硬截断 → 振荡 (logΔ)sin(Δt)/t；平滑截断 → 指数尾巴 | 新推导 |
-| 6 | 光锥 r=t ⟹ V(r)=1/r 修正，特征尺度 r~Δ=ln(λ_c/λ_min) | 新推导 |
+| 1 | No external observer ⟹ scale invariance ⟹ observer state ρ=C/λ (log-uniform spectrum, no characteristic scale) | source (preprint 1.3 §3, uniqueness theorem) |
+| 2 | A real observer's spectrum has **finite support** λ∈[λ_min, λ_c] (the observer has a resolution upper bound) | new hypothesis |
+| 3 | The truncation introduces a characteristic scale Δ=ln(λ_c/λ_min), breaking scale invariance | new derivation |
+| 4 | The support of h(ω)~log\|ω\| is cut to \|ω\|≤Δ ⟹ the 1/t tail of G(t) is modified | new derivation |
+| 5 | Hard cutoff → oscillating (logΔ)sin(Δt)/t; smooth cutoff → exponential tail | new derivation |
+| 6 | Light cone r=t ⟹ V(r)=1/r modified, characteristic scale r~Δ=ln(λ_c/λ_min) | new derivation |
 
-### 物理问题（一句话）
+### The physical question in one sentence
 
-预印本 1.3 证的是「**全知**观察者（ρ=C/λ 无截断）→ 纯 1/r」。但真实观察者**有限**（有 λ_c 分辨率上限）。这个截断会破坏尺度不变，产生一个**观察者依赖的引力修正**，特征尺度由观察者的「分辨率范围」Δ=ln(λ_c/λ_min) 决定。门 1 就是要把这个修正的形式 + 量级算出来。
+Preprint 1.3 proves the **omniscient** observer (ρ=C/λ, no truncation) → pure 1/r. But a real observer is **finite** (has a resolution bound λ_c). That truncation breaks scale invariance and produces an **observer-dependent gravity correction** with a characteristic scale set by the observer's "resolution range" Δ=ln(λ_c/λ_min). Gate 1 computes the form + magnitude of this correction.
 
-### 实验清单
+### Experiments
 
-| 实验 | 类型 | 问题 | 结果 |
+| Experiment | Type | Question | Result |
 | --- | --- | --- | --- |
-| `exp_scale_invariance` | 符号 | 尺度不变 ρ(cλ)=c⁻¹ρ(λ) 的唯一解 = C/λ；截断如何破坏它 | 见 `_last_run.json` |
-| `exp_observer_g` | 符号+数值 | 有限观察者 h(ω)=log\|ω\| 截断 → G(t) 尾巴修正 | 见 `_last_run.json` |
-| `exp_cutoff_robust` | 数值 | 硬截断 vs 平滑截断，修正是否 robust | 见 `_last_run.json` |
-| `exp_gravity_correction` | 数值 | 光锥 r=t → V(r) 修正形式 + 量级 + 可测性 | 见 `_last_run.json` |
+| `exp_scale_invariance` | symbolic | the unique solution of scale invariance ρ(cλ)=c⁻¹ρ(λ) = C/λ; how truncation breaks it | see `_last_run.json` |
+| `exp_observer_g` | symbolic+numerical | finite-observer h(ω)=log\|ω\| truncated → G(t) tail correction | see `_last_run.json` |
+| `exp_cutoff_robust` | numerical | hard vs smooth cutoff; is the correction robust | see `_last_run.json` |
+| `exp_gravity_correction` | numerical | light cone r=t → V(r) correction form + magnitude + measurability | see `_last_run.json` |
 
-### 运行
+### Run
 
 ```bash
 py -m experiments.exp_scale_invariance
@@ -61,50 +61,50 @@ py -m experiments.exp_cutoff_robust
 py -m experiments.exp_gravity_correction
 ```
 
-### 门 1 最终结论（负结果）
+### Gate 1 final conclusion (negative result)
 
-**观察者内化不产生可观测的「观察者依赖长程引力修正」。**
+**Observer internalization produces no observable "observer-dependent long-range gravity correction".**
 
-- 尺度不变唯一解 ρ=C/λ（据，符号确认）；
-- 截断引入特征尺度 Δ=ln(λ_c/λ_min)（新推导，符号确认）；
-- 但**硬截断的振荡项 (logΔ)sin(Δt)/t 是截断伪影**，物理的平滑窗口下尾巴严格恢复 1/t（数值确认）；
-- **G_Δ(t) 随 Δ→∞ 严格收敛到 −π/t（纯 1/t）**（scipy quad 确认）。
+- Scale invariance has the unique solution ρ=C/λ (source, symbolically confirmed);
+- Truncation introduces the characteristic scale Δ=ln(λ_c/λ_min) (new derivation, symbolically confirmed);
+- But the hard-cutoff oscillation (logΔ)sin(Δt)/t is a **truncation artifact** — under a physical smooth window the tail strictly recovers 1/t (numerically confirmed);
+- **G_Δ(t) converges strictly to −π/t (pure 1/t) as Δ→∞** (scipy quad).
 
-根因：观察者分辨率 λ_c 只影响短程（大频率），不影响长程（ω→0 的对数奇性）。长程 1/r 是引力可观测的部分，故门 1 不产生可测的观察者依赖修正。
+Root cause: the observer resolution λ_c only affects short range (large frequencies), not long range (the logarithmic singularity at ω→0). Long-range 1/r is the observable part of gravity, so Gate 1 yields no measurable observer-dependent correction.
 
 ---
 
-## 门 2：内禀 Kramers 材料对称性预言（已收口 = 正结果，独有预言成立）
+## Gate 2: Intrinsic Kramers material-symmetry prediction (closed = positive result, the distinctive prediction holds)
 
-### 推导链
+### Derivation chain
 
-| 步 | 内容 | 性质 |
+| Step | Content | Nature |
 | --- | --- | --- |
-| 1 | spinless 物理 T=K ⟹ T²=+1（无 Kramers）；涌现 T'=JK ⟹ T'²=−1（有 Kramers） | 据（预印本 1.1 定理 1/5） |
-| 2 | π 磁通偶数尺寸自对偶 ⟹ 构造实反对称正交 J（J²=−1，JD=DJ） | 据（exp7）+ 新验证 |
-| 3 | 虚扰动 iM（破 T）Kramers 存活 ⟺ JM=−MJ | 新推导（核心判据） |
-| 4 | 物理 Haldane 次近邻虚跃迁（破 T）→ Kramers 仍存活 | 新推导（材料预言） |
+| 1 | spinless physical T=K ⟹ T²=+1 (no Kramers); emergent T'=JK ⟹ T'²=−1 (Kramers exists) | source (preprint 1.1 Theorems 1/5) |
+| 2 | π-flux even-size self-duality ⟹ construct a real antisymmetric orthogonal J (J²=−1, JD=DJ) | source (exp7) + re-verified |
+| 3 | Under an imaginary perturbation iM (T-breaking), Kramers survives ⟺ JM=−MJ | new derivation (the core criterion) |
+| 4 | The physical Haldane next-nearest-neighbor imaginary hopping (T-breaking) → Kramers still survives | new derivation (the material prediction) |
 
-### 实验清单
+### Experiments
 
-| 实验 | 类型 | 问题 | 结果 |
+| Experiment | Type | Question | Result |
 | --- | --- | --- | --- |
-| `exp_kramers_T2` | 符号 | T'=JK(T'²=−1) vs 物理 T=K(T²=+1) 区分 | 见 `_last_run.json` |
-| `exp_kramers_J` | 数值 | π 磁通 D + 涌现 J，自对偶 JD=DJ | 见 `_last_run.json` |
-| `exp_kramers_breakT` | 数值 | 虚扰动 iM，Kramers 存活 ⟺ JM=−MJ | 见 `_last_run.json` |
-| `exp_kramers_haldane` | 数值 | 物理 Haldane 项（次近邻虚跃迁）破 T 仍 Kramers | 见 `_last_run.json` |
+| `exp_kramers_T2` | symbolic | distinguish T'=JK (T'²=−1) from physical T=K (T²=+1) | see `_last_run.json` |
+| `exp_kramers_J` | numerical | π-flux D + emergent J, self-dual JD=DJ | see `_last_run.json` |
+| `exp_kramers_breakT` | numerical | imaginary perturbation iM, Kramers survives ⟺ JM=−MJ | see `_last_run.json` |
+| `exp_kramers_haldane` | numerical | the physical Haldane term (next-nearest-neighbor imaginary hopping) breaks T yet Kramers survives | see `_last_run.json` |
 
-### 门 2 最终结论（正结果）
+### Gate 2 final conclusion (positive result)
 
-**spinless（无自旋）系统物理时间反演 T²=+1 本无 Kramers，但 π 磁通涌现 T'=JK（T'²=−1）强加 Kramers 简并——标准理论里不可能，框架独有。**
+**A spinless system with physical time reversal T²=+1 has no Kramers degeneracy, but the π-flux emergent T'=JK (T'²=−1) imposes Kramers degeneracy — impossible in the standard theory, distinctive to this framework.**
 
-- T'=JK 保护 Kramers ⟺ J·H*·J⁻¹=H ⟺ JM=−MJ（虚扰动 iM，M 实反对称）；
-- M 与 J 反对易 → Kramers 存活；M 与 J 对易 → Kramers 破坏（数值两极坐实）；
-- 物理 Haldane 次近邻虚跃迁（真实破 T 扰动）→ Kramers 仍存活（**t₂=0.1~5.0 全存活，门 2 扩展 `exp_gate2_extension` 已推到 5.0**）。
+- T'=JK protects Kramers ⟺ J·H*·J⁻¹=H ⟺ JM=−MJ (imaginary perturbation iM, M real antisymmetric);
+- M anticommutes with J → Kramers survives; M commutes with J → Kramers broken (both extremes verified numerically);
+- The physical Haldane next-nearest-neighbor imaginary hopping (a genuine T-breaking perturbation) → Kramers still survives (**all of t₂=0.1~5.0; Gate 2 extension `exp_gate2_extension` pushed to 5.0**).
 
-可检验材料预言：真实材料若实现 π 磁通（受挫磁体 / 冷原子 π 磁通晶格 / 拓扑材料），应表现 spinless 系统的 Kramers 二重简并，且对破 T 扰动鲁棒。
+Testable material prediction: a real material realizing π flux (frustrated magnets / cold-atom π-flux lattices / topological materials) should exhibit the Kramers double degeneracy of a spinless system, robust against T-breaking perturbations.
 
-### 运行
+### Run
 
 ```bash
 py -m experiments.exp_kramers_T2
@@ -115,26 +115,26 @@ py -m experiments.exp_kramers_haldane
 
 ---
 
-## Born 偏离判据（已精确化）
+## Born deviation criterion (refined)
 
-### 推导链（据，预印本 1.0 §4/§6）
+### Derivation chain (source: preprint 1.0 §4/§6)
 
-| 步 | 内容 | 性质 |
+| Step | Content | Nature |
 | --- | --- | --- |
-| 1 | 自指（无外部观察者）⟹ 概率 SO(3) 协变 ⟹ p=f(m̂·n̂)（弱命题，定理 1） | 据 |
-| 2 | 逆命题：p 依赖绝对方向 ⟺ 存在外部参考系（偏离判据，定理 2） | 据 |
-| 3 | 偏离度 D = (Σ_{ℓ≥1, m≠0} \|c_{ℓm}\|²)^{1/2}（球谐展开，只统计方位角分量） | 精确化 |
+| 1 | Self-reference (no external observer) ⟹ SO(3)-covariant probabilities ⟹ p=f(m̂·n̂) (the weak proposition, Theorem 1) | source |
+| 2 | Converse: p depends on an absolute direction ⟺ an external reference frame exists (the deviation criterion, Theorem 2) | source |
+| 3 | Deviation D = (Σ_{ℓ≥1, m≠0} \|c_{ℓm}\|²)^{1/2} (spherical-harmonic expansion, counting only azimuthal components) | refinement |
 
-### 精确化结果（exp_born_precision）
+### Refinement results (exp_born_precision)
 
-- **纯 Born**：D ≈ 0.03（数值噪声，随采样点 N 增大 →0），无外部观察者；
-- **引入偏好方向 ε**：D ≈ 2.04·ε（线性，ε=0.1 时 D≈0.2，远大于噪声）——外部观察者的定量签名。
+- **Pure Born**: D ≈ 0.03 (numerical noise, →0 as sampling N grows) — no external observer;
+- **Preferred direction ε introduced**: D ≈ 2.04·ε (linear; at ε=0.1, D≈0.2, far above noise) — the quantitative signature of an external observer.
 
-**关键澄清**：偏离度 D 只统计 **m≠0** 的球谐分量（Y_{ℓm} 含 e^{imφ}，m≠0 才对应「方位角依赖」= 横向偏好 = 外部参考系）。m=0 的 Y_{ℓ0} 是轴对称的（只依赖极角 cosθ），不违反 SO(3) 协变。
+**Key clarification**: D counts only the **m≠0** spherical harmonics (Y_{ℓm} contains e^{imφ}; only m≠0 corresponds to "azimuthal dependence" = transverse preference = an external reference frame). The m=0 harmonics Y_{ℓ0} are axisymmetric (depend only on the polar angle cosθ) and do not violate SO(3) covariance.
 
-**诚实边界**：主打「偏离 ⟺ 外部观察者」判据，不推导 Born 本身（(1+x)/2 是输入，arXiv:2604.27125 已抢 Born 推导）。
+**Honest boundary**: the selling point is the "deviation ⟺ external observer" criterion, not a derivation of Born itself ((1+x)/2 is an input; arXiv:2604.27125 already took the Born derivation).
 
-### 运行
+### Run
 
 ```bash
 py -m experiments.exp_born_precision
@@ -142,49 +142,49 @@ py -m experiments.exp_born_precision
 
 ---
 
-## 优先挖方向（2026-09-25 全部推完）
+## Priority directions (all derived by 2026-09-25)
 
-### 门 2 扩展：内禀 Kramers 对破 T 扰动的鲁棒性
+### Gate 2 extension: robustness of intrinsic Kramers against T-breaking
 
-| 实验 | 类型 | 结果 |
+| Experiment | Type | Result |
 | --- | --- | --- |
-| `exp_gate2_extension` | 数值 | Haldane 破 T 扫到 t₂=5.0 仍 Kramers（强鲁棒）；对易扰动破坏（判据 JM=−MJ 坐实） |
+| `exp_gate2_extension` | numerical | Haldane T-breaking scanned to t₂=5.0, Kramers still survives (strong robustness); commuting perturbations break it (the criterion JM=−MJ established) |
 
-**结论**：内禀 Kramers 对「破 T 虚扰动」强鲁棒（存活到 t₂=5.0），对「赝自旋对易扰动」敏感（破坏）——这是「内禀 vs 标准 Kramers」的可观测区别。诚实标注：spinless「无物理 Zeeman 响应」是定义性的，门 2 扩展价值在「把判据强度范围坐实」，非新独立预言。
+**Conclusion**: intrinsic Kramers is strongly robust against "T-breaking imaginary perturbations" (survives to t₂=5.0) and sensitive to "pseudospin-commuting perturbations" (broken) — the observable distinction between "intrinsic vs standard Kramers". Honest note: the spinless "no physical Zeeman response" is definitional; the extension's value is pinning down the criterion's strength range, not a new independent prediction.
 
-### C₂(z) 材料对应：偶 m 禁戒的可观测签名
+### C₂(z) material correspondence: the observable signature of the even-m selection rule
 
-| 实验 | 类型 | 结果 |
+| Experiment | Type | Result |
 | --- | --- | --- |
-| `exp_c2z_material` | 符号+数值 | 球谐选择规则 Y(φ+π)=(−1)^m Y 误差 2.3e-15；反对称场偶 m 功率 1.2e-3 vs 奇 m 12.7（差 4 量级） |
+| `exp_c2z_material` | symbolic+numerical | spherical-harmonic selection rule Y(φ+π)=(−1)^m Y with error 2.3e-15; antisymmetric-field even-m power 1.2e-3 vs odd-m 12.7 (4 orders apart) |
 
-**结论**：C₂(z) 偶 m 禁戒的完整推导链坐实——定理第 2 步（球谐选择规则，误差 2.3e-15）+ 第 3 步（反对称 ⟹ 偶 m=0，含 ℓ=0 单极）。材料可测签名 = 远场球谐分解偶 m 功率消失（旋量 BEC/磁 Hopfion）。真实 Hopfion Q=2,3,4 的偶 m 审计（<10⁻⁶）在 hopf_skyrme_cpu 项目（论文草稿 §4.3）。
+**Conclusion**: the complete derivation chain of the C₂(z) even-m selection rule is established — theorem step 2 (spherical-harmonic selection rule, error 2.3e-15) + step 3 (antisymmetric ⟹ even m = 0, including the ℓ=0 monopole). The material-measurable signature = vanishing even-m power in the far-field spherical-harmonic decomposition (spinor BEC / magnetic Hopfions). The even-m audit of real Hopfions Q=2,3,4 (<10⁻⁶) lives in the `hopf_skyrme_cpu` project (paper draft §4.3).
 
-### 门 3 精确化：颜色 ⟹ 手征 逻辑链
+### Gate 3 refinement: the color ⟹ chirality logic chain
 
-| 实验 | 类型 | 结果 |
+| Experiment | Type | Result |
 | --- | --- | --- |
-| `exp_gate3_precision` | 符号 | 正向链每环验证；逆命题依赖 su(3) 来源唯一性（开放问题） |
+| `exp_gate3_precision` | symbolic | every ring of the forward chain verified; the converse depends on su(3) source uniqueness (an open problem) |
 
-**结论**：正命题（两 Z₂ ⟹ su(3)）每环已符号验证；逆命题（su(3) ⟹ 两 Z₂）强度 = su(3) 来源唯一性，而唯一性是开放问题。
+**Conclusion**: the forward proposition (two Z₂'s ⟹ su(3)) is verified ring by ring symbolically; the converse (su(3) ⟹ two Z₂'s) has strength equal to the su(3) source uniqueness, which is open.
 
-### 自指 → 量子信息
+### Self-reference → quantum information
 
-| 实验 | 类型 | 结果 |
+| Experiment | Type | Result |
 | --- | --- | --- |
-| `exp_gate_selfref_qinfo` | 数值 | 谱投影 PVM（完备性 5e-16、正交性 2e-16）= 稳定子码构件 |
+| `exp_gate_selfref_qinfo` | numerical | spectral projections form a PVM (completeness 5e-16, orthogonality 2e-16) = stabilizer-code building blocks |
 
-**结论**：完整链「厄米 D ⟹ 谱投影 {P_k} ⟹ 正交投影测量（PVM）⟹ 稳定子码（量子纠错码）的码空间投影构件」。开放层只剩「具体纠什么错」（Knill-Laflamme 的 c_ab 具体值，需指定错误模型）。
+**Conclusion**: the full chain "Hermitian D ⟹ spectral projections {P_k} ⟹ projection-valued measure (PVM) ⟹ stabilizer (quantum error-correcting) code-space projections" holds. The only open layer is "which errors are corrected" (the Knill–Laflamme c_ab values, requiring a specified error model).
 
-### 模流量子计量（换角度）
+### Modular-flow quantum metrology (a different angle)
 
-| 实验 | 类型 | 结果 |
+| Experiment | Type | Result |
 | --- | --- | --- |
-| `exp_gate_modular_metrology` | 数值 | 谱离散性 = 有限维标准事实，非框架独有 |
+| `exp_gate_modular_metrology` | numerical | spectral discreteness = a standard finite-dimensional fact, not framework-distinctive |
 
-**结论**：门 4 否了「谱隙」角度，本实验否了「谱离散性」角度——两个角度都不是框架独有的可观测区别，模流量子计量这条 P2 方向无独有预言。
+**Conclusion**: Gate 4 killed the "spectral gap" angle; this experiment kills the "spectral discreteness" angle — neither is a framework-distinctive observable difference. This P2 direction has no distinctive prediction.
 
-### 运行
+### Run
 
 ```bash
 py -m experiments.exp_gate2_extension
@@ -196,24 +196,24 @@ py -m experiments.exp_gate_modular_metrology
 
 ---
 
-## 标准预言（引力侧，标准非独有，2026-09-25 推完）
+## Standard predictions (gravity side; standard, not distinctive; derived 2026-09-25)
 
-> **定位**：v9 第 3 步「引力侧标准预言」（顺带，**非独有预言**）。四个预言任何热核展开/量子基础框架都给类似形式，**不能区分框架**。价值 = 给框架参数来源 + 坐实量级 + LQG/CDT 对话入口。
+> **Position**: v9 Step 3 "gravity-side standard predictions" (incidental, **not distinctive**). Any heat-kernel-expansion / quantum-foundation framework gives similar forms — they **cannot distinguish the framework**. Value = framework parameter origins + order-of-magnitude anchoring + an entry point for LQG/CDT dialogue.
 
-| 实验 | 类型 | 结果 |
+| Experiment | Type | Result |
 | --- | --- | --- |
-| `exp_standard_predictions` | 数值 | 黑洞阴影 $(l_P/M)^2$=1.2e-78（恒星）/2.8e-96（M87*）；引力波色散 $\frac32(k/M_P)^2$=1.7e-81（100Hz）；伽马暴延迟 线性 33.7s / 二次 4.1e-15s；维度流 d_s 读出 2.01/3.01/4.02、λ_c 种子未算 |
+| `exp_standard_predictions` | numerical | black-hole shadow $(l_P/M)^2$ = 1.2e-78 (stellar) / 2.8e-96 (M87*); GW dispersion $\frac32(k/M_P)^2$ = 1.7e-81 (100 Hz); GRB delay: linear 33.7 s / quadratic 4.1e-15 s; dimensional flow d_s readout 2.01/3.01/4.02 (λ_c seed not computed) |
 
-**结论（诚实）**：四个标准预言量级全部远低于可测阈值，或框架未直接算：
+**Conclusion (honest)**: all four standard predictions are orders of magnitude below measurable thresholds, or not directly computed by the framework:
 
-- **黑洞阴影** ~1e-78（EHT 精度 1e-1，差 77 量级）；
-- **引力波色散** ~1e-81（LIGO 精度 1e-15，差 66 量级）；
-- **伽马暴延迟**：线性 33.7s 可测但**框架无 Lorentz 破坏来源**（低能有效理论洛伦兹协变，「最小长度」=离散化截断，不给 Lorentz 破坏）；二次 4.1e-15s 测不出；
-- **维度流**：只有 λ_c 种子，$d_s(\sigma)$ 跑动函数未直接算。
+- **Black-hole shadow** ~1e-78 (EHT precision 1e-1 — 77 orders short);
+- **GW dispersion** ~1e-81 (LIGO precision 1e-15 — 66 orders short);
+- **GRB delay**: the linear 33.7 s is measurable but **the framework has no Lorentz-breaking origin** (the low-energy effective theory is Lorentz-covariant; the "minimal length" = a discretization cutoff gives no Lorentz breaking); the quadratic 4.1e-15 s is unmeasurable;
+- **Dimensional flow**: only the λ_c seed; the running function $d_s(\sigma)$ is not directly computed.
 
-**定位**：不是框架可证伪硬货（硬货在几何/代数/拓扑侧），是「及格线 + 社区入口」。成文见 vault [[量子潮水理论引力侧标准预言：黑洞阴影、引力波色散、伽马射线暴延迟与维度流]]（`2.0/预印本/`）。
+**Position**: not falsifiable hard goods (those live on the geometric/algebraic/topological side); it is "the pass line + a community entry point".
 
-### 运行
+### Run
 
 ```bash
 py -m experiments.exp_standard_predictions
@@ -221,22 +221,23 @@ py -m experiments.exp_standard_predictions
 
 ---
 
-## 类比引力（门 1 观察者引力修正的声学度规探针，2026-09-30 归位）
+## Analogue gravity (the acoustic-metric probe of Gate 1's observer-gravity corrections, filed 2026-09-30)
 
-| 实验 | 类型 | 结果 |
+| Experiment | Type | Result |
 | --- | --- | --- |
-| `acoustic_probe` | 符号 | 1+1D 声学度规（Painlevé–Gullstrand）标量曲率 R=-2c''/c（声速二阶导/声速）——类比引力（BEC 声学视界）的曲率锚点，纯 print |
+| `acoustic_probe` | symbolic | the 1+1D acoustic metric (Painlevé–Gullstrand) scalar curvature R = −2c''/c (second derivative of the sound speed over the sound speed) — the curvature anchor of analogue gravity (BEC acoustic horizons), pure print |
 
 ---
 
-## 冯诺伊曼分工
+## The von Neumann division of labor
 
-- **符号（sympy）**：恒等式级（函数方程唯一解、Fourier 核的解析形式、T² 符号）——精确、无舍入误差；
-- **数值（numpy/scipy）**：实际算量（截断谱、尾巴拟合、自对偶 J、简并重数）——算具体数。
+- **Symbolic (sympy)**: identity-level claims (unique solutions of functional equations, analytic forms of Fourier kernels, T² signs) — exact, no rounding error;
+- **Numerical (numpy/scipy)**: concrete computations (truncated spectra, tail fits, self-dual J, degeneracy multiplicities) — concrete numbers.
 
-## 关联
+## Related
 
-- vault：[[量子潮水理论行动指南 v9（A和B完成·超导收口·独有预言两门）]]、[[应用版图与待分析清单（观察者引力修正+内禀Kramers）]]、[[门1收口：观察者引力修正负结果（观察者分辨率不改变长程1r）]]、[[门2收口：内禀Kramers（π磁通T²=−1）框架独有预言成立]]
-- 上游（门 1）：预印本 1.3《长程引力的观察者态路径》，代码 `gauge_emergence/experiments/exp_gravity_uniqueness.py`
-- 上游（门 2）：预印本 1.1《内部 SU(2) 的涌现》，代码 `self_ref_spacetime/experiments/exp7_k2_*.py`
-- 上游（标准预言）：`a_4` 高阶曲率（[[4D载体与Seeley-DeWitt：A1+A2完整推导（维度谱4+a2到EH+a4不查表）]]）+ 谱维数 $d_s$（家底 9）+ 量子化=有限截断（最小长度）；成文见 [[量子潮水理论引力侧标准预言：黑洞阴影、引力波色散、伽马射线暴延迟与维度流]]
+- Vault: 《量子潮水理论行动指南 v9》; 《门1收口：观察者引力修正负结果》; 《门2收口：内禀Kramers（π磁通T²=−1）框架独有预言成立》
+- Upstream (Gate 1): preprint 1.3 *The observer-state route to long-range gravity* — DOI [10.5281/zenodo.22814210](https://doi.org/10.5281/zenodo.22814210); code `gauge_emergence/experiments/exp_gravity_uniqueness.py`
+- Upstream (Gate 2): preprint 1.1 *Emergence of Internal SU(2)* — DOI [10.5281/zenodo.22718774](https://doi.org/10.5281/zenodo.22718774); code `self_ref_spacetime/experiments/exp7_k2_*.py`
+- Published papers of this project: *Intrinsic Kramers degeneracy* — DOI [10.5281/zenodo.23119144](https://doi.org/10.5281/zenodo.23119144); *The C₂(z) even-m selection rule* — DOI [10.5281/zenodo.23118948](https://doi.org/10.5281/zenodo.23118948)
+- Archived copy of this repository: [10.5281/zenodo.25833576](https://doi.org/10.5281/zenodo.25833576)

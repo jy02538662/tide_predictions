@@ -238,7 +238,7 @@ py -m experiments.exp_standard_predictions
 
 ## Related
 
-- Vault: 《量子潮水理论行动指南 v9》; 《门1收口：观察者引力修正负结果》; 《门2收口：内禀Kramers（π磁通T²=−1）框架独有预言成立》
+- Related working derivations: the v9 action guide; the Gate 1 closure (observer gravity corrections — negative result); the Gate 2 closure (intrinsic Kramers, π-flux T²=−1 — the framework-distinctive prediction holds).
 - Upstream (Gate 1): preprint 1.3 *The observer-state route to long-range gravity* — DOI [10.5281/zenodo.22814210](https://doi.org/10.5281/zenodo.22814210); code `gauge_emergence/experiments/exp_gravity_uniqueness.py`
 - Upstream (Gate 2): preprint 1.1 *Emergence of Internal SU(2)* — DOI [10.5281/zenodo.22718774](https://doi.org/10.5281/zenodo.22718774); code `self_ref_spacetime/experiments/exp7_k2_*.py`
 - Published papers of this project: *Intrinsic Kramers degeneracy* — DOI [10.5281/zenodo.23119144](https://doi.org/10.5281/zenodo.23119144); *The C₂(z) even-m selection rule* — DOI [10.5281/zenodo.23118948](https://doi.org/10.5281/zenodo.23118948)
